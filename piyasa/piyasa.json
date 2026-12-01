@@ -1,9 +1,9 @@
 {
- "guncelleme": "2026-11-29T23:32:04+03:00",
+ "guncelleme": "2026-12-01T10:40:41+03:00",
  "kaynak": "Truncgil Finans (finans.truncgil.com)",
  "yazan": "Mac yerel betiği",
- "durum": "ok",
- "hata": null,
+ "durum": "hata",
+ "hata": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
  "sonBasarili": "2026-11-29T23:32:04+03:00",
  "kaynakSaati": "2026-11-29 23:32:01",
  "kalemler": [
