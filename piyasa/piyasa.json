@@ -1,9 +1,9 @@
 {
- "guncelleme": "2026-12-04T05:55:56+03:00",
+ "guncelleme": "2026-12-04T06:11:03+03:00",
  "kaynak": "Truncgil Finans (finans.truncgil.com)",
  "yazan": "Mac yerel betiği",
- "durum": "ok",
- "hata": null,
+ "durum": "hata",
+ "hata": "Remote end closed connection without response",
  "sonBasarili": "2026-12-04T05:55:56+03:00",
  "kaynakSaati": "2026-12-04 05:55:02",
  "kalemler": [
