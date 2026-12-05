@@ -1,9 +1,9 @@
 {
- "guncelleme": "2026-12-05T21:09:59+03:00",
+ "guncelleme": "2026-12-05T21:25:53+03:00",
  "kaynak": "Truncgil Finans (finans.truncgil.com)",
  "yazan": "Mac yerel betiği",
- "durum": "ok",
- "hata": null,
+ "durum": "hata",
+ "hata": "<urlopen error _ssl.c:1112: The handshake operation timed out>",
  "sonBasarili": "2026-12-05T21:09:59+03:00",
  "kaynakSaati": "2026-12-05 21:09:02",
  "kalemler": [
