@@ -1,9 +1,9 @@
 {
- "guncelleme": "2026-12-17T20:21:29+03:00",
+ "guncelleme": "2026-12-17T23:48:19+03:00",
  "kaynak": "Truncgil Finans (finans.truncgil.com)",
  "yazan": "Mac yerel betiği",
  "durum": "hata",
- "hata": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+ "hata": "Remote end closed connection without response",
  "sonBasarili": "2026-12-16T21:35:57+03:00",
  "kaynakSaati": "2026-12-16 21:35:01",
  "kalemler": [
