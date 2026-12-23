@@ -1,38 +1,38 @@
 {
- "guncelleme": "2026-12-23T21:19:39+03:00",
+ "guncelleme": "2026-12-23T22:55:18+03:00",
  "kaynak": "Truncgil Finans (finans.truncgil.com)",
  "yazan": "Mac yerel betiği",
- "durum": "hata",
- "hata": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
- "sonBasarili": "2026-12-23T20:50:00+03:00",
- "kaynakSaati": "2026-12-23 20:49:01",
+ "durum": "ok",
+ "hata": null,
+ "sonBasarili": "2026-12-23T22:55:18+03:00",
+ "kaynakSaati": "2026-12-23 22:55:02",
  "kalemler": [
   {
    "k": "altin",
    "ad": "Gram altın",
    "birim": "TL",
-   "deger": 5975.36,
-   "alis": 5974.3,
-   "satis": 5975.36,
-   "degisimYuzde": 0.31
+   "deger": 5975.77,
+   "alis": 5974.91,
+   "satis": 5975.77,
+   "degisimYuzde": 0.32
   },
   {
    "k": "usd",
    "ad": "Dolar",
    "birim": "USD/TRY",
-   "deger": 51.4914,
-   "alis": 51.477,
-   "satis": 51.4914,
+   "deger": 51.4891,
+   "alis": 51.4781,
+   "satis": 51.4891,
    "degisimYuzde": 0.04
   },
   {
    "k": "eur",
    "ad": "Euro",
    "birim": "EUR/TRY",
-   "deger": 55.1691,
-   "alis": 55.1036,
-   "satis": 55.1691,
-   "degisimYuzde": 0.03
+   "deger": 55.1398,
+   "alis": 55.0762,
+   "satis": 55.1398,
+   "degisimYuzde": -0.03
   }
  ],
  "kontrol": {
