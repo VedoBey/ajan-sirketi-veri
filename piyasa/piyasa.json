@@ -1,9 +1,9 @@
 {
- "guncelleme": "2026-12-27T15:53:40+03:00",
+ "guncelleme": "2026-12-28T00:10:03+03:00",
  "kaynak": "Truncgil Finans (finans.truncgil.com)",
  "yazan": "Mac yerel betiği",
- "durum": "ok",
- "hata": null,
+ "durum": "hata",
+ "hata": "Expecting ',' delimiter: line 1 column 6749 (char 6748)",
  "sonBasarili": "2026-12-27T15:53:40+03:00",
  "kaynakSaati": "2026-12-27 15:53:02",
  "kalemler": [
